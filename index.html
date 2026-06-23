@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>User Termination for AI-Claim - HiccupBro Team</title>
+<style>
+  body {
+    font-family: monospace;
+    margin: 20px;
+    background-color: #f0f0f0;
+    position: relative;
+  }
+  /* Logo fixed at top left with size */
+  #logo {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+  }
+  /* Title pushed down and centered */
+  h2 {
+    margin-top: 80px; /* Push down below logo */
+    text-align: center;
+  }
+  /* Trophy image at top center after appeal */
+  #trophy {
+    display: block;
+    margin: 20px auto;
+    height: 100px;
+  }
+  /* Main content styles */
+  .question-container {
+    display: none;
+  }
+  .question-container.active {
+    display: block;
+  }
+  .question {
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 5px;
+  }
+  h3 {
+    margin-top: 0;
+  }
+  .choices {
+    margin-left: 20px;
+  }
+  button {
+    margin-top: 10px;
+    padding: 5px 10px;
+  }
+  #result {
+    margin-top: 10px;
+    font-weight: bold;
+  }
+  /* Final message styles */
+  #finalMessage {
+    display: none;
+    text-align: center;
+    padding: 20px;
+  }
+  #finalMessage h2 {
+    margin-bottom: 10px;
+  }
+  #finalMessage img {
+    display: block;
+    margin: 20px auto;
+    height: 150px;
+  }
+  .date-info {
+    font-weight: normal;
+  }
+  footer {
+    margin-top: 40px;
+    font-family: monospace;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<!-- Top left logo with size fixed -->
+<img id="logo" src="HCBT_Img_c42a.png" alt="HiccupBro Logo" />
+
+<!-- Title pushed down -->
+<h2 style="margin-top:80px;">User Termination for AI-Claim</h2>
+
+<div id="quiz">
+
+  <!-- Question 1 -->
+  <div class="question-container active" id="question1">
+    <div class="question">
+      <h3>1. What is the primary purpose of AI-Claim systems on platforms like YouTube?</h3>
+      <div class="choices">
+        <label><input type="radio" name="q1" value="A"> A) To promote new creators</label><br>
+        <label><input type="radio" name="q1" value="B"> B) To automatically detect copyright infringement and violations</label><br>
+        <label><input type="radio" name="q1" value="C"> C) To increase viewer engagement</label><br>
+        <label><input type="radio" name="q1" value="D"> D) To suggest videos based on user preferences</label><br>
+      </div>
+      <button onclick="submitAnswer(1, 'B', event)">Next</button>
+      <div id="result1"></div>
+    </div>
+  </div>
+
+  <!-- Question 2 -->
+  <div class="question-container" id="question2">
+    <div class="question">
+      <h3>2. Which of the following is a common reason for a user being terminated or banned due to AI-Claims?</h3>
+      <div class="choices">
+        <label><input type="radio" name="q2" value="A"> A) Consistently creating high-quality content</label><br>
+        <label><input type="radio" name="q2" value="B"> B) Making false claims about other creators</label><br>
+        <label><input type="radio" name="q2" value="C"> C) Violating copyright or community guidelines through false reporting or misuse of AI claims</label><br>
+        <label><input type="radio" name="q2" value="D"> D) Engaging positively with viewers in comments</label><br>
+      </div>
+      <button onclick="submitAnswer(2, 'C', event)">Next</button>
+      <div id="result2"></div>
+    </div>
+  </div>
+
+  <!-- Question 3 -->
+  <div class="question-container" id="question3">
+    <div class="question">
+      <h3>3. Why is fake sponsorship a concern within creator communities?</h3>
+      <div class="choices">
+        <label><input type="radio" name="q3" value="A"> A) It helps promote legitimate brands better</label><br>
+        <label><input type="radio" name="q3" value="B"> B) It can mislead viewers into thinking a creator is officially sponsored when they are not</label><br>
+        <label><input type="radio" name="q3" value="C"> C) It increases a creator’s revenue legitimately</label><br>
+        <label><input type="radio" name="q3" value="D"> D) It is encouraged by platforms to boost engagement</label><br>
+      </div>
+      <button onclick="submitAnswer(3, 'B', event)">Next</button>
+      <div id="result3"></div>
+    </div>
+  </div>
+
+  <!-- Question 4 -->
+  <div class="question-container" id="question4">
+    <div class="question">
+      <h3>4. Which statement best describes the actions of Thisguy995 regarding false claims or sponsorships?</h3>
+      <div class="choices">
+        <label><input type="radio" name="q4" value="A"> A) Thisguy995 has been involved in spreading false information and fake sponsorships</label><br>
+        <label><input type="radio" name="q4" value="B"> B) Thisguy995 has been falsely accused but is actually a good user who has not done anything wrong</label><br>
+        <label><input type="radio" name="q4" value="C"> C) Thisguy995 is banned for misconduct</label><br>
+        <label><input type="radio" name="q4" value="D"> D) Thisguy995 openly admits to faking sponsorships</label><br>
+      </div>
+      <button onclick="submitAnswer(4, 'B', event)">Next</button>
+      <div id="result4"></div>
+    </div>
+  </div>
+
+  <!-- Question 5 -->
+  <div class="question-container" id="question5">
+    <div class="question">
+      <h3>5. When a creator is falsely flagged or banned due to an AI-Claim, what should they do?</h3>
+      <div class="choices">
+        <label><input type="radio" name="q5" value="A"> A) Accept the ban without dispute</label><br>
+        <label><input type="radio" name="q5" value="B"> B) Submit a dispute with evidence of their original content and rights</label><br>
+        <label><input type="radio" name="q5" value="C"> C) Create new accounts immediately</label><br>
+        <label><input type="radio" name="q5" value="D"> D) Ignore and stop creating content</label><br>
+      </div>
+      <button onclick="submitAnswer(5, 'B', event)">Next</button>
+      <div id="result5"></div>
+    </div>
+  </div>
+
+  <!-- Question 6 -->
+  <div class="question-container" id="question6">
+    <div class="question">
+      <h3>6. What is a potential risk of spreading false accusations about a creator, such as claiming AI use or fake sponsorships?</h3>
+      <div class="choices">
+        <label><input type="radio" name="q6" value="A"> A) It can improve the creator’s reputation</label><br>
+        <label><input type="radio" name="q6" value="B"> B) It can violate community guidelines and lead to penalties or bans for the accuser</label><br>
+        <label><input type="radio" name="q6" value="C"> C) It has no impact on the community</label><br>
+        <label><input type="radio" name="q6" value="D"> D) It always results in a permanent ban for the accused creator</label><br>
+      </div>
+      <button onclick="submitAnswer(6, 'B', event)">Next</button>
+      <div id="result6"></div>
+    </div>
+  </div>
+
+  <!-- Question 7 -->
+  <div class="question-container" id="question7">
+    <div class="question">
+      <h3>7. Why is it important to verify claims before reporting or accusing someone of misconduct?</h3>
+      <div class="choices">
+        <label><input type="radio" name="q7" value="A"> A) To ensure fair treatment and avoid unjust penalties</label><br>
+        <label><input type="radio" name="q7" value="B"> B) To speed up the process</label><br>
+        <label><input type="radio" name="q7" value="C"> C) Because all claims are automatically verified by AI</label><br>
+        <label><input type="radio" name="q7" value="D"> D) It is not necessary to verify claims</label><br>
+      </div>
+      <button onclick="submitAnswer(7, 'A', event)">Next</button>
+      <div id="result7"></div>
+    </div>
+  </div>
+
+  <!-- Question 8 -->
+  <div class="question-container" id="question8">
+    <div class="question">
+      <h3>8. Which of the following best describes the role of AI-Claim systems in content moderation?</h3>
+      <div class="choices">
+        <label><input type="radio" name="q8" value="A"> A) To manually review every video and comment</label><br>
+        <label><input type="radio" name="q8" value="B"> B) To automatically flag potential violations for review, which may sometimes lead to false positives</label><br>
+        <label><input type="radio" name="q8" value="C"> C) To promote videos with high engagement</label><br>
+        <label><input type="radio" name="q8" value="D"> D) To replace human moderators entirely</label><br>
+      </div>
+      <button onclick="submitAnswer(8, 'B', event)">Finish</button>
+      <div id="result8"></div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Final Message Container -->
+<div id="finalMessage">
+  <h2>Nice work! You have took the appeal.</h2>
+  <img src="HCBT_Img_e38b.png" alt="Trophy" />
+  <div>
+    <h2>What happens next?</h2>
+    <ul>
+      <li>
+        Your access to our YouTube channel will re-new in <span class="date-info" id="nextYear"></span>.
+      </li>
+      <li>
+        After the re-new, you are now free to enjoy YouTube and create a new YouTube account, but if you do something bad, your channel will once again be banned.
+      </li>
+    </ul>
+    <p>Your score: <span id="score"></span> out of 8</p>
+  </div>
+</div>
+
+<footer>
+Copyrighted by © 2026 HiccupBro Team Communications Co., Ltd.<br>
+All Rights Reserved.<br>
+Reproduction or redistribution without permission is prohibited under law no. 9610 (19/02/1998) from Brazil.
+</footer>
+
+<!-- Audio files with specific IDs -->
+<audio id="audioA" src="HCBT_Audio_a19c.wav"></audio>
+<audio id="audioB" src="HCBT_Audio_b23d.wav"></audio>
+<audio id="audioC" src="HCBT_Audio_c45f.wav"></audio>
+<audio id="audioD" src="HCBT_Audio_d67g.wav"></audio>
+<audio id="audioE" src="HCBT_Audio_e89h.wav"></audio>
+<audio id="audioF" src="HCBT_Audio_f01j.wav"></audio>
+
+<script>
+  let currentQuestion = 1;
+  const totalQuestions = 8;
+  let scoreCount = 0;
+  const answers = ['B','B','B','B','B','B','A','B']; // correct answers for each question
+
+  // Load all audio elements with IDs a-f and 1-8
+  const audioA = document.getElementById('audioA');
+  const audioB = document.getElementById('audioB');
+  const audioC = document.getElementById('audioC');
+  const audioD = document.getElementById('audioD');
+  const audioE = document.getElementById('audioE');
+  const audioF = document.getElementById('audioF');
+
+  const sndCorrect = document.getElementById('audioA');
+  const sndResult = document.getElementById('audioB');
+  const sndWrong = document.getElementById('audioC');
+
+  function showQuestion(n) {
+    for (let i = 1; i <= totalQuestions; i++) {
+      document.getElementById('question' + i).classList.remove('active');
+    }
+    document.getElementById('question' + n).classList.add('active');
+  }
+
+  function submitAnswer(questionNumber, correctAnswer, event) {
+    const options = document.getElementsByName('q' + questionNumber);
+    let selected = null;
+    for (const option of options) {
+      if (option.checked) {
+        selected = option.value;
+        break;
+      }
+    }
+    const resultDiv = document.getElementById('result' + questionNumber);
+    if (selected === null) {
+      resultDiv.innerHTML = '<span style="color: orange;">Please select an answer.</span>';
+      return;
+    }
+    // Check answer and update score
+    if (selected === correctAnswer) {
+      scoreCount++;
+      resultDiv.innerHTML = '<span style="color: green;">Correct!</span>';
+      sndCorrect.currentTime = 0;
+      sndCorrect.play();
+    } else {
+      resultDiv.innerHTML = '<span style="color: red;">Incorrect. The correct answer is ' + correctAnswer + '.</span>';
+      sndWrong.currentTime = 0;
+      sndWrong.play();
+    }
+
+    // Disable button
+    event.target.disabled = true;
+
+    // Transition after delay
+    setTimeout(() => {
+      if (questionNumber < totalQuestions) {
+        currentQuestion++;
+        showQuestion(currentQuestion);
+      } else {
+        // Show final message with score and date
+        sndResult.currentTime = 0;
+        sndResult.play();
+
+        document.getElementById('quiz').style.display = 'none';
+        document.getElementById('finalMessage').style.display = 'block';
+
+        // Calculate next year date string
+        const today = new Date();
+        const nextYear = today.getFullYear() + 1;
+
+        // Formatting date: e.g., 16th May 2026
+        const day = today.getDate();
+        const monthNames = ["January", "February", "March", "April", "May", "June",
+                            "July", "August", "September", "October", "November", "December"];
+        const month = monthNames[today.getMonth()];
+
+        // Function to get ordinal suffix
+        function getOrdinal(n) {
+          const s=["th","st","nd","rd"], v=n%100;
+          return n+(s[(v-20)%10]||s[v]||s[0]);
+        }
+
+        const todayStr = getOrdinal(day) + ' ' + month + ' ' + today.getFullYear();
+        const nextYearStr = getOrdinal(day) + ' ' + month + ' ' + nextYear;
+
+        document.getElementById('nextYear').innerText = nextYearStr;
+        document.getElementById('score').innerText = scoreCount;
+      }
+    }, 1500);
+  }
+
+  // Initialize first question
+  showQuestion(currentQuestion);
+</script>
+
+</body>
+</html>
